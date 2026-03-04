@@ -8,18 +8,19 @@ body {
 }
 
 button {
-background-color: #04AA6D; /* Verde */
-color: white;
+background-color: #ffffff;
+margin-left: 20px;
+color: black;
 border: none;
 padding: 10px 20px;
-font-size: 16px;
+font-size: 15px;
 cursor: pointer;
-border-radius: 5px; /* Bordas arredondadas */
-transition: background-color 0.3s ease; /* Efeito suave no hover */
+border-radius: 5px;
 }
 
 button:hover {
-background-color: #028a5e; /* Cor mais escura no hover */
+background-color: #000000;
+color: white;
 }
 .chamado {
     background-color: rgb(4, 22, 99);

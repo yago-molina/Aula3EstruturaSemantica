@@ -2,17 +2,19 @@ function gerarTicket() {
 
     const nomeRaw = document.getElementById("input-nome").value;
     const nomeLimpo = nomeRaw.toUpperCase().trim();
-        
+    
+    // 1
         if (nomeRaw.length < 3) {
             alert("O nome deve ter pelo menos 3 Caracteres.");
             document.getElementById("ticket-resultado").style.display = "none";
             return;
         }
-
+    // 2
     const primeiroNome = nomeLimpo.length[0];
     const ultimoNome = nomeLimpo[nomeLimpo.length - 1];
     const nomeFormatado = primeiroNome + " " + ultimoNome;
-
+    
+    // 3
     const diasPrazo = Number(document.getElementById("input-urgencia").value);
 
     // instanciando a classe date na variável dataAtual se tornando o objeto dataAtual
