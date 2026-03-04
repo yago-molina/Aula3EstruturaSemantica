@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width", initial-scale="1.0">
+    <title>Ticket</title>
+    <link rel="stylesheet" href="../style/style.css">
+</head>
+<body>
+    <main>
+        <section class="chamado">
+            <h2>Abertura do Chamado</h2>
+            <label>Nome completo:</label>
+            <input type="text" id="input-nome" placeholder="Digite seu nome" minlength="3" required>
+            <br><br>
+            <label type="text">Escolha o nivel de urgência:</label>
+            <br>
+            <select id="input-urgencia">
+                <option value="2">Alta: 2 Dias</option>
+                <option value="7">Média: 7 Dias</option>
+                <option value="10">Baixo: 10 Dias</option>
+            </select>
+
+            <button onclick="gerarTicket()">Gerar Ticket</button>
+        </section>
+
+        <section id="ticket-resultado" class="ticket" style="display:none;">
+            <h2>Ticket Geral</h2>
+            <p>Cliente <strong id="out-nome"></strong></p>
+            <p>Data de Abertura <time id="out-data"></time></p>
+            <p>Prazo de respotas: <mark id="out-prazo"></mark></p>
+        </section>
+    </main>
+</body>
+<script src="../scripts/script.js"></script>
+</html>
